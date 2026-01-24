@@ -243,13 +243,16 @@ Ispod u tablici navodimo koliko je sati koja osoba uložila u pojedinu komponent
 | Sudjelovanje na sastancima | 20 | 11 | 11 | 12 | 13 | 11 | 14
 
 
-
 # Dijagram pregleda promjena 
+<img width="800" alt="dgavranic&#39;s Commits (1)" src="https://github.com/user-attachments/assets/a49d1140-2e78-4319-b576-efa9ae1deb40" />
+<img width="800" alt="maucikamau&#39;s Commits" src="https://github.com/user-attachments/assets/f1e84d4b-279c-4c59-b91d-a9ef23ed402a" />
+<img width="800" alt="ivandzep&#39;s Commits" src="https://github.com/user-attachments/assets/a8baa976-6ffe-4b05-b143-a873ccc3a3a1" />
+<img width="800" alt="lesren1473&#39;s Commits" src="https://github.com/user-attachments/assets/c8b7d849-41b6-45d9-89a8-c1e1cf3cb47b" />
+<img width="800" alt="ReneeGulan&#39;s Commits" src="https://github.com/user-attachments/assets/73971030-d920-4c13-999a-8b1fc09fd943" />
+<img width="800" alt="chokzzzz&#39;s Commits" src="https://github.com/user-attachments/assets/088536a9-4155-4f97-9899-d928b7325a40" />
+<img width="800" alt="draguly&#39;s Commits" src="https://github.com/user-attachments/assets/8915a88d-1e2b-46e6-89c2-68574714c9bd" />
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+
 
 # Ključni izazovi i rješenja
 ### Zaključak rada
